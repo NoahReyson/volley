@@ -1421,6 +1421,10 @@ CONTENT_EN.exercices={
  "Manchette de dos":{nom:"Overhead back pass", materiel:"Balls", objectif:"Work on the overhead forearm pass behind you: the recovery move when the ball flies over the player and must be sent back over their head.",
   deroule:["Two players about 2 m apart, the first with their back to their partner.","The partner tosses a high, looping ball far over the first player (toward the front).","The first player gets under the ball and sends it back with a forearm pass over their head, behind them, to the partner.","Chain several balls, then switch roles."],
   consignes:["Read the trajectory early and move to get under the ball","Forearm platform angled backward, push with the legs","A high return to give the partner time to play"],
-  variantes:["Harder: vary the toss length and speed the ball up","Over the net: place the players on each side and return over the net"]}
+  variantes:["Harder: vary the toss length and speed the ball up","Over the net: place the players on each side and return over the net"]},
+ "Attaque courte après relance":{nom:"Quick attack after the feed", materiel:"Balls", objectif:"Chain a quick attack off a short set right after feeding: work on the middle's move to the 3 m line and the timing with the setter, while an outside hitter delivers a perfect pass.",
+  deroule:["An outside hitter sets up in defense / reception, a setter in their spot, on the same side of the net.","A middle stands on the same side, back to the net, with a ball.","The middle sends a more or less easy ball to the outside hitter, who must pass it perfectly to the setter.","Meanwhile, the middle moves quickly to the 3 m line and chains a quick attack off a short set from the setter.","You can swap the roles of the middle and the outside hitter."],
+  consignes:["A perfect pass to the setter, with a steady target","Middle: explosive move to the 3 m line as soon as the ball is released","Timing with the setter: be ready to hit on the short set","Setter: a short, tight set at the right height"],
+  variantes:["Harder: vary the difficulty of the ball sent to the outside hitter, or speed up the set","Easier: an easy ball to the outside hitter and a slightly higher set"]}
 };
 /* ===EN_NEXT=== */

@@ -1612,6 +1612,27 @@ const EXERCICES = [
       {type:"player",team:"A",label:"1",path:[{x:4.5,y:4.6},{x:4.5,y:3.4},{x:4.5,y:4.6}]},
       {type:"ball",path:[{x:4.2,y:6.3},{x:4.2,y:3},{x:4.8,y:6.2}]}
     ]}
+  },
+  {
+    nom:"Attaque courte après relance",
+    themes:["Attaque","Réception","Passe"], niveau:"Confirmé", joueurs:{min:3,max:12}, duree:15,
+    materiel:"Des ballons",
+    objectif:"Enchaîner une attaque rapide à la passe courte après avoir relancé : travailler le déplacement du central vers la ligne des 3 m et le timing avec le passeur, pendant qu'un R4 assure une réception parfaite.",
+    deroule:[
+      "Un R4 se place en défense / réception, un passeur à sa place, du même côté du filet.",
+      "Un central se tient du même côté, dos au filet, avec un ballon.",
+      "Le central envoie un ballon plus ou moins simple au R4, qui doit faire une réception parfaite au passeur.",
+      "Pendant ce temps, le central se déplace rapidement sur la ligne des 3 m et enchaîne une attaque rapide sur une passe courte du passeur.",
+      "Possibilité d'inverser les rôles du central et du R4."
+    ],
+    consignes:["Réception parfaite au passeur, cible stable","Central : déplacement explosif vers la ligne des 3 m dès le ballon lâché","Timing avec le passeur : être prêt à frapper sur la passe courte","Passeur : passe courte et tendue, à bonne hauteur"],
+    variantes:["Plus dur : varier la difficulté du ballon envoyé au R4, ou accélérer la passe","Plus facile : ballon simple au R4 et passe un peu plus haute"],
+    schema:{terrain:"half",elements:[
+      {type:"player",team:"A",label:"P",x:5.4,y:1.8},
+      {type:"player",team:"A",label:"R4",x:2.6,y:6},
+      {type:"player",team:"C",label:"C",path:[{x:4.8,y:4},{x:3.9,y:3.1}]},
+      {type:"ball",path:[{x:4.6,y:3.9},{x:2.6,y:5.8},{x:5.3,y:1.9},{x:3.9,y:2.9},{x:4.2,y:0.2}]}
+    ]}
   }
 ];
 
